@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Official Interiorz</title>
+    <style>
+        /* --- BRAND DESIGN SYSTEM & RESET --- */
+        :root {
+            --primary-dark: #111113;
+            --surface-card: #1c1c1f;
+            --accent-gold: #d4af37;
+            --text-light: #ffffff;
+            --text-grey: #a1a1aa;
+            --border-color: #2e2e33;
+            --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: var(--font-family);
+            background-color: var(--primary-dark);
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            background: rgba(17, 17, 19, 0.95);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid var(--border-color);
+            backdrop-filter: blur(10px);
+        }
+
+        .logo {
+            font-size: 1.15rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--text-light);
+            text-decoration: none;
+        }
+        
+        .logo span {
+            color: var(--accent-gold);
+        }
+
+        .menu-toggle {
+            background: none;
+            border: none;
+            color: var(--text-light);
+            font-size: 1.4rem;
+            cursor: pointer;
+        }
+
+        .nav-overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(11, 11, 13, 0.98);
+            z-index: 2000;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 25px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .nav-overlay.open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .close-menu {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: none;
+            border: none;
+            color: var(--text-light);
+            font-size: 2rem;
+        }
+
+        .nav-overlay a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+
+        .section-title {
+            text-align: center;
+            padding: 40px 20px 10px;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 2px;
+            background: var(--accent-gold);
+            margin: 8px auto 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <nav>
+        <a href="index.html" class="logo">Official <span>Interiorz</span></a>
+        <button class="menu-toggle" id="openMenuBtn">&#9776;</button>
+    </nav>
+
+    <!-- Overlay Mobile Navigation -->
+    <div class="nav-overlay" id="menuOverlay">
+        <button class="close-menu" id="closeMenuBtn">&times;</button>
+        <a href="index.html#home">Home</a>
+        <a href="about.html" style="color: var(--accent-gold);">About Us</a>
+        <a href="index.html#portfolio">Portfolio</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#contact">Consultation</a>
+    </div>
+
+    <!-- Main About Content Section -->
+    <main style="padding: 20px 20px 60px; max-width: 600px; margin: 0 auto;">
+        <h3 class="section-title">About Us</h3>
+        
+        <div style="text-align: center; margin-top: 25px;">
+            <h4 style="color: var(--accent-gold); font-size: 1.2rem; font-weight: 600; margin-bottom: 15px; text-transform: uppercase;">
+                Crafting Environments, Inspiring Lives
+            </h4>
+            
+            <p style="color: var(--text-grey); font-size: 0.95rem; font-weight: 300; line-height: 1.7; margin-bottom: 35px; text-align: justify;">
+                At <strong>Official Interiorz</strong>, we believe every space has a story waiting to be told. We are dedicated full-service specialists combining premium visual structure, architectural detail, and practical spatial design. From high-end residential interiors to striking building exteriors, we turn raw concepts into functional masterworks.
+            </p>
+
+            <div style="display: flex; flex-direction: column; gap: 15px; text-align: left;">
+                
+                <!-- --- BRAND IMAGERY --- -->
+                <!-- Replace the URL below with your own design showcase picture -->
+                <div style="width: 100%; border-radius: 8px; overflow: hidden; border: 1px solid var(--border-color); box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
+                    <img src="img 1.jpeg" 
+                         alt="Official Interiorz Studio Showcase" 
+                         style="width: 100%; height: auto; display: block; object-fit: cover;">
+                </div>
+                
+                <!-- Card 1 -->
+                <div style="background-color: var(--surface-card); padding: 20px; border-radius: 8px; border: 1px solid var(--border-color);">
+                    <img src="img 2.jpeg" 
+                         alt="Official Interiorz Studio Showcase" 
+                         style="width: 100%; height: auto; display: block; object-fit: cover;">
+                    <div style="color: var(--accent-gold); font-size: 1.2rem; margin-bottom: 5px;">✦</div>
+                    <h5 style="font-size: 1rem; margin-bottom: 5px; font-weight: 600; text-transform: uppercase;">Uncompromised Quality</h5>
+                    <p style="color: var(--text-grey); font-size: 0.88rem; font-weight: 300;">We source superior raw elements and implement sharp details to secure long-term durability and absolute aesthetic elegance.</p>
+                </div>
+            
+                <!-- Card 2 -->
+                <div style="background-color: var(--surface-card); padding: 20px; border-radius: 8px; border: 1px solid var(--border-color);">
+                    <img src="img 3.jpeg" 
+                         alt="Official Interiorz Studio Showcase" 
+                         style="width: 100%; height: auto; display: block; object-fit: cover;">
+                    <div style="color: var(--accent-gold); font-size: 1.2rem; margin-bottom: 5px;">✦</div>
+                    <h5 style="font-size: 1rem; margin-bottom: 5px; font-weight: 600; text-transform: uppercase;">Tailored Innovation</h5>
+                    <p style="color: var(--text-grey); font-size: 0.88rem; font-weight: 300;">Your lifestyle steers our layout scripts. Every curve, lighting drop, and texture scheme matches your unique design targets.</p>
+                </div>
+            
+            </div>
+        </div>
+    </main>
+
+    <!-- JavaScript for Mobile Menu Controls -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuToggle = document.getElementById('openMenuBtn');
+            const menuClose = document.getElementById('closeMenuBtn');
+            const menuOverlay = document.getElementById('menuOverlay');
+
+            menuToggle.addEventListener('click', () => menuOverlay.classList.add('open'));
+            menuClose.addEventListener('click', () => menuOverlay.classList.remove('open'));
+            
+            // Close menu if links are clicked
+            document.querySelectorAll('.nav-overlay a').forEach(link => {
+                link.addEventListener('click', () => menuOverlay.classList.remove('open'));
+            });
+        });
+    </script>
+</body>
+</html>
